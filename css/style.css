@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+
+body,
+html {
+    min-height: 100vh;
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+.webName {
+    font-family: "SilkScreen", monospace;
+    color: #59ff21;
+    font-size: 64px;
+}
+
+.score {
+    font-family: "SilkScreen", monospace;
+    color: #59ff21;
+    font-size: 32px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+body {
+    background: #111;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+
+}
+
+header {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.vbox {
+    width: 25px;
+    height: 120px;
+    background: #59ff21;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    cursor: grab;
+    user-select: none;
+
+}
+
+
+
+#paddle {
+    left: 30px;
+    top: 250px;
+
+}
+
+
+.arena {
+    border: 2px solid #59ff21;
+    width: 1000px;
+    height: 600px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+#ball {
+    width: 20px;
+    height: 20px;
+    background: #59ff21;
+    border-radius: 50%;
+    position: absolute;
+    left: 500px;
+    top: 300px;
+}
+
+#yourGoal {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 100%;
+    background: rgba(255, 0, 0, 0.2);
+}
+
+#otherGoal {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 20px;
+    height: 100%;
+    background: rgba(0, 255, 0, 0.2);
+}
+
+#points {
+    color: #59ff21;
+    font-family: "SilkScreen", monospace;
+    font-size: 32px;
+    position: relative;
+    top: 10px;
+    left: 10px;
+}
